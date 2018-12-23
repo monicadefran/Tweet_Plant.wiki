@@ -28,7 +28,7 @@ The components are listed in the following list:
 
 
 
-X. Install OpenCV for Python in Raspbian.
+9. Install OpenCV for Python in Raspbian.
 
 pip3 install opencv-contrib-python
 
