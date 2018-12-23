@@ -26,3 +26,19 @@ The components are listed in the following list:
 3. Open the SD card writing tool software and write the SD card
 
 
+
+
+X. Install OpenCV for Python in Raspbian.
+
+pip3 install opencv-contrib-python
+
+sudo apt-get install libhdf5-dev
+sudo apt-get install libhdf5-serial-dev
+sudo apt-get install libatlas-base-dev
+sudo apt-get install libjasper-dev
+sudo apt-get install libqtgui4
+sudo apt-get install python3-pyqt5
+
+
+
+
